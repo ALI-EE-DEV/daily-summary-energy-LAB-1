@@ -1,0 +1,1 @@
+# daily-summary-energy-LAB-1
