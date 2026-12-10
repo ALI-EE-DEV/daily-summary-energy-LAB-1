@@ -1,4 +1,5 @@
 # daily-summary-energy-LAB-
+# lab 1 NAME: ALI WAHAB , REG: 24jzele0589
 report_date = date(2026, 12, 10)       # date
 average_load_power_kw = 1.8             # float
 operating_hours = 6                     # int
